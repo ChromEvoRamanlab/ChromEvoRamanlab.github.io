@@ -27,7 +27,7 @@ Every discovery here is a team effort. Meet the people who make it happen. <br>
 .team-join, .team-join:hover { display: block; text-decoration: none; }
 </style>
 <p class="team-jump">
-<a href="#staff">Principal Investigator &amp; Staff</a>
+<a href="#staff">Staff</a>
 <a href="#undergrads">Undergraduate Researchers</a>
 <a href="#join">Join us</a>
 </p>
@@ -89,7 +89,7 @@ Every discovery here is a team effort. Meet the people who make it happen. <br>
   <a class="team-join" href="/join/"><img class="team-photo" src="/assets/img/you.jpg" alt="You?"></a>
   <details>
     <summary><span class="team-name">You?</span><span class="team-title">We're actively recruiting</span></summary>
-    <div class="team-blurb">We're actively recruiting at <strong>all levels</strong> — lab manager, research technicians, graduate students, and postdoctoral fellows. If you're excited about using evolutionary approaches to study chromatin and epigenetics, we'd love to hear from you. See <a href="/join/">Join Us</a> for full details.</div>
+    <div class="team-blurb">We're actively recruiting for research technicians, graduate students, and postdoctoral fellows. If you're excited about using evolutionary approaches to study chromatin and epigenetics, we'd love to hear from you. See <a href="/join/">Join Us</a> for full details.</div>
   </details>
 </div>
 </div>
