@@ -32,7 +32,7 @@ Every discovery here is a team effort. Meet the people who make it happen. <br>
 <a href="#join">Join us</a>
 </p>
 <div class="team-section">
-<h3 id="staff">Principal Investigator &amp; Staff</h3>
+<h3 id="staff">Staff</h3>
 <div class="team-grid">
 <div class="team-card">
   <img class="team-photo" src="/assets/img/pi-photo.jpeg" alt="Pravrutha Raman">
