@@ -44,9 +44,9 @@ Every discovery here is a team effort. Meet the people who make it happen. <br>
   </details>
 </div>
 <div class="team-card">
-  <img class="team-photo" src="/assets/img/kelinpinesfuneda.jpg" alt="Kelin Pines Funeda" style="object-position: center 30%;">
+  <img class="team-photo" src="/assets/img/kelinfunespineda.jpg" alt="Kelin Funes Pineda" style="object-position: center 30%;">
   <details>
-    <summary><span class="team-name">Kelin Pines Funeda</span><span class="team-title">Research Technician</span></summary>
+    <summary><span class="team-name">Kelin Funes Pineda</span><span class="team-title">Research Technician</span></summary>
     <div class="team-blurb">Kelin (she/her) graduated from the University of Massachusetts Lowell with a B.S. in Biology, concentrating in Biotechnology, and a minor in Public Health. As an undergraduate she joined the <a href="https://leewormlab.weebly.com/">Lee Lab</a>, getting experience in epigenetics research working with <em>C. elegans</em>. With the mentorship of Dr. Teresa Lee, Kelin developed a passion for studying gene regulation and its implications for human health. At the Raman Lab, Kelin is excited to contribute to research on chromatin evolution while helping build a new lab from the ground up. Kelin plans to pursue a Ph.D. in the coming years and is particularly interested in the intersection of molecular biology, genetics, and public health.<br><br>
     Outside the lab, Kelin enjoys baking, dancing, and listening to BTS.</div>
   </details>
