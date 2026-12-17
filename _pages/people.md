@@ -44,7 +44,7 @@ Every discovery here is a team effort. Meet the people who make it happen. <br>
   </details>
 </div>
 <div class="team-card">
-  <img class="team-photo" src="/assets/img/kelin-pines-funeda.jpg" alt="Kelin Pines Funeda" style="object-position: center 30%;">
+  <img class="team-photo" src="/assets/img/kelinpinesfuneda.jpg" alt="Kelin Pines Funeda" style="object-position: center 30%;">
   <details>
     <summary><span class="team-name">Kelin Pines Funeda</span><span class="team-title">Research Technician</span></summary>
     <div class="team-blurb">Kelin (she/her) graduated from the University of Massachusetts Lowell with a B.S. in Biology, concentrating in Biotechnology, and a minor in Public Health. As an undergraduate she joined the <a href="https://leewormlab.weebly.com/">Lee Lab</a>, getting experience in epigenetics research working with <em>C. elegans</em>. With the mentorship of Dr. Teresa Lee, Kelin developed a passion for studying gene regulation and its implications for human health. At the Raman Lab, Kelin is excited to contribute to research on chromatin evolution while helping build a new lab from the ground up. Kelin plans to pursue a Ph.D. in the coming years and is particularly interested in the intersection of molecular biology, genetics, and public health.<br><br>
@@ -57,7 +57,7 @@ Every discovery here is a team effort. Meet the people who make it happen. <br>
 <h3 id="undergrads">Undergraduate Researchers</h3>
 <div class="team-grid">
 <div class="team-card">
-  <img class="team-photo" src="/assets/img/alana-commons.jpg" alt="Alana C. Commons" style="object-position: center 40%;">
+  <img class="team-photo" src="/assets/img/alanaccommons.jpg" alt="Alana C. Commons" style="object-position: center 40%;">
   <details>
     <summary><span class="team-name">Alana C. Commons</span><span class="team-title">Undergraduate Researcher</span></summary>
     <div class="team-blurb">Alana is completing her B.S. in Biology at the University of Massachusetts Boston. In the Raman lab, she is learning how to identify and analyze phylogenetic variation in histones and other chromatin genes, while helping set up the lab. Alana is interested in understanding whether shifts in histone-coding sequences are associated with non-coding regulatory elements.<br><br>
@@ -65,7 +65,7 @@ Every discovery here is a team effort. Meet the people who make it happen. <br>
   </details>
 </div>
 <div class="team-card">
-  <img class="team-photo" src="/assets/img/andrea-jeantilus.jpg" alt="Andrea Jeantilus" style="object-position: 55% 30%;">
+  <img class="team-photo" src="/assets/img/andreajeantilus.jpg" alt="Andrea Jeantilus" style="object-position: 55% 30%;">
   <details>
     <summary><span class="team-name">Andrea Jeantilus</span><span class="team-title">Undergraduate Researcher and McNair Scholar</span></summary>
     <div class="team-blurb">Andrea is a Biology and Psychology major and a <a href="https://www.umb.edu/science-mathematics/academic-departments/biology/student-resources/undergraduate-research-opportunities/">McNair Scholar</a> at the University of Massachusetts Boston. She is passionate about leadership, community service, research and health advocacy. She joined the lab of Dr. Pravrutha Raman for her undergraduate research, where she develops her understanding of chromatin evolution, how its changes affect gene expression and how these factors ultimately contribute to disease. Andrea hopes to go to grad school and pursue a career in cancer research, particularly in geriatric patients, to better understand how both biological and psychological factors influence cancer development, treatment, and recovery in older adults, and possibly become part of a solution.<br><br>
@@ -73,7 +73,7 @@ Every discovery here is a team effort. Meet the people who make it happen. <br>
   </details>
 </div>
 <div class="team-card">
-  <img class="team-photo" src="/assets/img/jayden-giang.jpg" alt="Jayden Giang" style="object-position: center 35%;">
+  <img class="team-photo" src="/assets/img/jaydengiang.jpg" alt="Jayden Giang" style="object-position: center 35%;">
   <details>
     <summary><span class="team-name">Jayden Giang</span><span class="team-title">Undergraduate Researcher</span></summary>
     <div class="team-blurb">Jayden is a biology major interested in cell and microbiology. He is a Boston local who has spent a lot of his time around the Common and Chinatown. He is a proud graduate of Medford Vocational and Technical High School's Biotechnology program and earned the Massachusetts Senate's Outstanding Vocational Technical Student of the Year Award. Jayden started in the Raman lab as a freshman and is excited to add to his toolkit and learn the scientific method before applying to graduate school, with the goal of entering the biotech industry.<br><br>
